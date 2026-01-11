@@ -1,0 +1,26 @@
+{
+  "name": "raylib-react",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "make -B -f MakeFile",
+    "pack": "babel index.jsx --out-file dist/index.js --presets @babel/preset-react && npx browserify dist/index.js -o dist/bundle.js",
+    "watch": "nodemon --watch dist/native.js --exec http-server -p 3000"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@babel/cli": "^7.28.3",
+    "@babel/preset-react": "^7.28.5",
+    "browserify": "^17.0.1",
+    "http-server": "^14.1.1",
+    "nodemon": "^3.1.11",
+    "raylib": "^0.9.0",
+    "react": "^18.1.0",
+    "react-dom": "^18.1.0",
+    "react-reconciler": "^0.28.0"
+  }
+}

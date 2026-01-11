@@ -1,0 +1,7 @@
+all: bundle.js native.js
+
+bundle.js: browser.js App.js
+	./node_modules/.bin/browserify dist/browser.js -o dist/bundle.js
+
+%.js: %.jsx
+	./node_modules/.bin/babel $< --out-file dist/$@ --presets @babel/preset-react
